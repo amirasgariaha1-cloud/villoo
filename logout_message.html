@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خروج موفق - ویـــلو</title>
+    <style>
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .logout-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+        .logout-icon {
+            font-size: 60px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        .logout-title {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .logout-message {
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 5px;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="logout-card">
+        <div class="logout-icon">
+            ✓
+        </div>
+        <h1 class="logout-title">خروج موفق</h1>
+        <div class="logout-message">
+            شما با موفقیت از سیستم خارج شدید.
+            <?php 
+            if (isset($_COOKIE['logout_message'])) {
+                echo '<br>کاربر: <strong>' . htmlspecialchars(urldecode($_COOKIE['logout_message'])) . '</strong>';
+                setcookie('logout_message', '', time() - 3600, '/');
+            }
+            ?>
+        </div>
+        <div>
+            <a href="admin_login.php" class="btn">ورود مجدد</a>
+            <a href="index.php" class="btn" style="background: #6c757d;">بازگشت به سایت</a>
+        </div>
+    </div>
+</body>
+</html>

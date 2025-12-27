@@ -1,0 +1,42 @@
+[10-Dec-2025 14:31:26 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string - int in C:\xampp\htdocs\villoo\app\Views\products.php:19
+Stack trace:
+#0 C:\xampp\htdocs\villoo\index.php(164): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\villoo\app\Views\products.php on line 19
+[10-Dec-2025 14:31:27 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string - int in C:\xampp\htdocs\villoo\app\Views\products.php:19
+Stack trace:
+#0 C:\xampp\htdocs\villoo\index.php(164): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\villoo\app\Views\products.php on line 19
+[10-Dec-2025 14:33:33 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string - int in C:\xampp\htdocs\villoo\app\Views\products.php:19
+Stack trace:
+#0 C:\xampp\htdocs\villoo\index.php(164): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\villoo\app\Views\products.php on line 19
+[18-Dec-2025 10:57:45 UTC] Connection failed: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)
+[18-Dec-2025 10:57:49 UTC] Connection failed: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)
+[18-Dec-2025 10:58:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/add_category.php on line 3
+[18-Dec-2025 11:52:53 UTC] Connection failed: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)
+[18-Dec-2025 11:53:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/categories.php on line 3
+[18-Dec-2025 11:53:01 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 13
+[18-Dec-2025 11:53:01 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 14
+[18-Dec-2025 12:00:13 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/categories.php on line 3
+[18-Dec-2025 12:00:13 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 13
+[18-Dec-2025 12:00:13 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 14
+[18-Dec-2025 12:00:23 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/categories.php on line 3
+[18-Dec-2025 12:00:23 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 13
+[18-Dec-2025 12:00:23 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 14
+[18-Dec-2025 12:00:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/categories.php on line 3
+[18-Dec-2025 12:00:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 13
+[18-Dec-2025 12:00:25 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 14
+[18-Dec-2025 12:00:36 UTC] Connection failed: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)
+[18-Dec-2025 12:00:38 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 36
+[18-Dec-2025 12:00:46 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 36
+[18-Dec-2025 12:06:51 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 36
+[18-Dec-2025 12:06:52 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 36
+[18-Dec-2025 12:07:10 UTC] Connection failed: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)
+[18-Dec-2025 12:07:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/villooir/public_html/categories.php on line 3
+[18-Dec-2025 12:07:14 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 13
+[18-Dec-2025 12:07:14 UTC] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in /home/villooir/public_html/categories.php on line 14
+[18-Dec-2025 12:20:24 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 6
+[18-Dec-2025 12:37:44 UTC] PHP Fatal error:  Cannot redeclare get_dashboard_stats() (previously declared in /home/villooir/public_html/dashboard.php:22) in /home/villooir/public_html/functions.php on line 6
